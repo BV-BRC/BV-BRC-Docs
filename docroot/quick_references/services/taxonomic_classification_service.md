@@ -18,8 +18,9 @@ The **Taxonomic Classification** submenu option under the **Services** main menu
 ## Input File
 This service is designed to process short reads. This can be via single read files, paired read files or the SRA run accession. 
 
-## Sample Identifiers
-The SAMPLE IDENTIFIER Field will auto populate with the file name. Edit the field by clicking into the text box. The text entered to this the SAMPLE IDENTIFER fields will be used throughout the output files for the service. This documentation refers to this field as a sample id.
+### Sample identifier
+The SAMPLE IDENTIFIER field fills in with the read file name. Edit it by clicking into the text box. The text entered in the SAMPLE IDENTIFIER field is used throughout the output files for the service. This documentation refers to this field as a sample id.
+
 ### Paired read library
 **Read File 1 & 2:** Many paired read libraries are given as FASTQ file pairs, with each file containing half of each read pair. Paired read files are expected to be sorted such that each read in a pair occurs in the same Nth position as its mate in their respective files. These files are specified as READ FILE 1 and READ FILE 2. For a given file pair, the selection of which file is READ 1 and which is READ 2 does not matter.
 
@@ -33,12 +34,12 @@ Allows direct upload of read files from the [NCBI Sequence Read Archive](https:/
 Read files placed here will be submitted to the service.
 
 ## Parameters
-We now support 16S and Whole Genome Sequencing (WGS). The Analysis type and database options will change according to which sequencing type is chosen.
+Taxonomic Classification supports 16S and Whole Genome Sequencing (WGS). The Analysis Type and Database options change according to which sequencing type is chosen.
 
-## Sequencing Type
+### Sequencing Type
 Please select the sequencing type according to your input reads or SRA run accession.
 
-## Analysis Type
+### Analysis Type
 
 See tutorial for a detailed explaination of each analysis type.  
 <br>
@@ -65,7 +66,7 @@ This pipeline uses a companion program to Kraken2 and the other tools in the Kra
 <br>
 __All analysis types use [Kraken 2](http://genomebiology.com/2014/15/3/R46)__ assigns taxonomic labels to metagenomic DNA sequences using exact alignment of k-mers. [Kraken 2 source code](https://ccb.jhu.edu/software/kraken2/) A MultiQC report will generate with the FastQC results and kraken results. If multiple samples are submitted, an interactive multisample comparison table is generated from the Kraken results.  
 <br>
-## Database
+### Database
 Reference taxonomic database used by the Kraken2.
 <br>
 __Whole genome sequencing databases (WGS)__
@@ -87,16 +88,16 @@ __[SILVA](https://www.arb-silva.de/)__ - The SILVA Database includes 16S rRNA ge
 <br>
 __[Greengenes](https://greengenes.lbl.gov/Download/)__ - Greengenes includes 16S rRNA gene sequences from bacteria and archaea.  
 
-## Filter Host Reads
+### Filter Host Reads
 If a host is chosen in the Filter Host Reads dropdown, [Hisat2](http://daehwankimlab.github.io/hisat2/) will align the reads to the host genome then remove any aligned reads that aligned to the host genome from the sample.  FastQC will run on the host removed reads.  Then the host removed reads are used in thee Kraken2 command.
 
-## Confidence Interval
+### Confidence Interval
 The default confidence interval is 0.1.  The classifier then will adjust labels up the tree until the label's score meets or exceeds that threshold.
 
-## Output Folder
+### Output Folder
 The workspace folder where results will be placed.
 
-## Output Name
+### Output Name
 Name used to uniquely identify results.
 
 ## Output Results

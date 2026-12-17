@@ -9,7 +9,7 @@ Release highlights
 ------------------
 
 -  **Viral genome reorganization:** segmented viral genomes are represented as unified genome records, with individual segments available in the Sequences tab.
--  **`Influenza Search <https://www.bv-brc.org/searches/InfluenzaSearch>`_ :** expanded filters, segment-level criteria, accession searches and reusable search workflows.
+- `Influenza Search <https://www.bv-brc.org/searches/InfluenzaSearch>`_: Expanded filters, segment-level criteria and accession searches.expanded filters, segment-level criteria, accession searches and reusable search workflows.
 -  **BV-BRC Copilot:** conversational assistance with data discovery and analysis planning, with improved analysis planning and approval controls.
 -  **Downloads and workspaces:** unified download wizard, customizable FASTA headers, saved searches and public workspace browsing without signing in.
 -  **Archaeopteryx.js 3.29:** updated phylogenetic tree viewer with multiple layouts, metadata-driven visualization, linked sequence and genome-region tracks, interactive tree exploration and flexible export options.

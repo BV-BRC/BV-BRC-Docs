@@ -1,0 +1,21 @@
+{% extends "!search.html" %}
+
+{#
+  The RTD theme's search.html only renders the results area; it expects the
+  search box to live in the sidebar. Add an in-page form so search.html is
+  usable on its own (and on narrow screens where the sidebar is hidden).
+  Sphinx's searchtools.js reads the ?q= query string on load and runs the
+  search, so a plain GET form is all that is needed.
+#}
+{% block body %}
+  <h1 id="search-documentation">{{ _('Search') }}</h1>
+  <form action="{{ pathto('search') }}" method="get" class="wy-form">
+    <input type="text" name="q" aria-labelledby="search-documentation"
+           placeholder="{{ _('Search docs') }}"
+           autocomplete="off" autocorrect="off" autocapitalize="off"
+           spellcheck="false" />
+    <input type="submit" value="{{ _('Search') }}" />
+    <span id="search-progress" style="padding-left: 10px"></span>
+  </form>
+  {{ super() }}
+{% endblock %}

@@ -16,7 +16,7 @@ Release highlights
 -  **Analysis tools:** Synteny Graph Service, updated tree and alignment workflows, and consistent service submission forms.
 -  **Site usability:** improved search accuracy, persistent column preferences, outbreak map filtering and small-screen layouts.
 
-An illustrated release guide with detailed descriptions and examples will be available soon.
+An illustrated release guide with detailed descriptions and examples will be available soon. While this release document is comprehensive; seek the 
 
 Viral genome reannotation and reorganization
 --------------------------------------------
@@ -26,7 +26,7 @@ Viral genomes are being reannotated using LowVan. For segmented viruses, individ
 -  **Influenza A, B, C and D, plus Bunyaviricetes and Reovirales**, are grouped by isolate (strain name, or host, date and place when there is none). Everything else is annotated as individual genomes.
 -  **Genome counts have changed.** The number of influenza A genome records decreases from approximately 1.65 million to 360,000 as individual segment records are grouped into genomes. This does not mean the individual segment sequences have been removed. The individual segments are still there: search, view and download them from the **Sequences** tab, where each carries its segment name (PB2, PB1, PA, HA, NP, NA, M, NS).
 -  **Genome quality:** Reannotated viral genomes are assigned a quality rating (*Good* or *Poor*) based on five criteria: ambiguous bases, segment completeness, segment length, protein completeness and protein length.
--  **Genome IDs change.** The old one-record-per-segment genomes are **marked Deprecated before the production release** and **deleted on 30 June 2027**; the new merged genomes have new IDs, so **genome groups that contain old records will not match.** Review and recreate affected genome groups before then. Keep your accession lists, and contact help@bv-brc.org for help recreating a group.
+-  **Genome IDs change.** The old one-record-per-segment genomes are **marked Deprecated before the production release** and **deleted on 30 June 2027**; the new merged genomes have new IDs, so **genome groups that contain old records will not match.
 -  **Genome Groups with individual sequence are no longer supported.**
 -  **Genome Tree and MSA** take these genomes directly, with a choice of segments per genome group. Use comparable segments (HA with HA).
 

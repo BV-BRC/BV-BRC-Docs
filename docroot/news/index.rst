@@ -24,6 +24,7 @@ News and Announcements
    :maxdepth: 1
    :caption: Latest News:
 
+   2026/2026-12-17-release-notes.rst
    2026/2026-10-14-Release-notes.rst
    2026/2026-05-27-Ebola_Outbreak.rst
    2026/2026-05-15-Hantavirus-Outbreak.rst

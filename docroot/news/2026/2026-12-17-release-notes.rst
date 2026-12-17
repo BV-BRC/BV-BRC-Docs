@@ -73,16 +73,16 @@ A conversational assistant for finding data and setting up analyses, reachable f
 
 Copilot availability depends on the deployment.
 
-Synteny Graph — major update
+Synteny Graph
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-The Synteny Graph Service has been expanded to support additional data types, an updated interface and improved phylogenetic tree visualization within the graph viewer.
+- **Synteny Graph Service:** a new comparative genomics service for exploring conserved gene neighborhoods, genome organization and evolutionary relationships through interactive visualizations.
 
 Menu changes
 ~~~~~~~~~~~~
 
 -  **Protein Stability Prediction** no longer appears in the Tools & Services menu (desktop or mobile).
--  **Strains** has been removed from the Searches menu, and the **Strains** tab is hidden on genome lists and genome groups. 
+-  **Strains** has been removed from the Searches menu, and the **Strains** tab is hidden on genome lists and genome groups because the genome records now include all of the associated data for a given strain. 
 
 Downloads
 ---------

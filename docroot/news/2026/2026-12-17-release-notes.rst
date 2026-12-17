@@ -30,11 +30,22 @@ Viral genomes are being reannotated using LowVan. For segmented viruses, individ
 -  **Genome Groups with individual sequence are no longer supported.**
 -  **Genome Tree and MSA** take these genomes directly, with a choice of segments per genome group. Use comparable segments (HA with HA).
 
-Important action for users
---------------------------
+----
 
-**June 30, 2027 — removal of deprecated viral genome records.** Review genome groups containing old per-segment genome IDs and recreate affected groups using the new unified records before the deadline. Retain accession lists and contact help@bv-brc.org for assistance. 
+    **⚠️ Action Required by June 30, 2027**
 
+    Deprecated viral genome records will be removed on June 30, 2027.
+
+    Users with affected genome groups should:
+
+    - Review existing genome groups.
+    - Recreate affected groups using the new unified genome records.
+    - Retain accession lists for future reference.
+
+    For assistance, contact
+    `help@bv-brc.org <mailto:help@bv-brc.org>`_.
+
+----
 
 Influenza Search
 ----------------
